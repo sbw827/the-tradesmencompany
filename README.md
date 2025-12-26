@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>THE TRADESMEN | General Contracting Services</title>
-  <meta name="description" content="THE TRADESMEN provide reliable general contracting services including window washing, car washing, lawn mowing, and more." />
+  <title>THE TRADESMEN COMPANY | General Contracting Services</title>
+  <meta name="description" content="THE TRADESMEN COMPANY provide reliable general contracting services including window washing, car washing, lawn mowing, and more." />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
     body { background: #f5f5f5; color: #222; line-height: 1.6; }
@@ -43,7 +43,7 @@
 <body>
 
   <header>
-    <h1>THE TRADESMEN</h1>
+    <h1>THE TRADESMEN COMPANY</h1>
     <p>Reliable General Contracting & Property Services</p>
   </header>
 
@@ -55,7 +55,7 @@
 
   <section id="about" class="hero">
     <h2>Quality Work. Honest Pricing.</h2>
-    <p>THE TRADESMEN provide dependable, professional general contracting services for homes and businesses. Whether you need routine maintenance or one-time help, we show up on time and get the job done right.</p>
+    <p>THE TRADESMEN COMPANY provides dependable, professional general contracting services for homes and businesses. Whether you need routine maintenance or one-time help, we show up on time and get the job done right.</p>
   </section>
 
   <section id="services">
@@ -90,7 +90,7 @@
 
   <section class="cta">
     <h2>Need Work Done?</h2>
-    <p>Contact THE TRADESMEN today for a fast, free estimate.</p>
+    <p>Contact THE TRADESMEN COMPANY today for a fast, free estimate.</p>
     <a href="#contact">Get a Quote</a>
   </section>
 
@@ -111,7 +111,7 @@
   </section>
 
   <footer>
-    <p>&copy; 2025 THE TRADESMEN. All rights reserved.</p>
+    <p>&copy; 2025 THE TRADESMEN COMPANY. All rights reserved.</p>
   </footer>
 
 </body>
